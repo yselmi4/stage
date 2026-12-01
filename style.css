@@ -1,0 +1,84 @@
+/* Background */
+.index {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-container .key{
+    width: 200px;
+    height: 170px;
+  }
+
+  /* Form Container */
+  .login-container {
+    background: #fff;
+    padding: 30px 70px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .registration-container {
+    background: #fff;
+    padding: 30px 110px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Form Style */
+  .login-form h2, .registration-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .login-form label,.registration-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #444;
+  }
+  
+  .login-form input,.registration-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .login-form .register-link, .registration-form .back-link {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #3366cc;
+    text-decoration: none;
+  }
+  
+  .login-form .register-link:hover, .registration-form .back-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Login Button */
+  .login-form button, .registration-form button{
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .login-form button:hover, .registration-form button:hover {
+    background-color: #0056b3;
+  }
+  
